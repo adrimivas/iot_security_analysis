@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IoT Security Analysis</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>IoT Security Analysis</h1>
+      <p class="lead">Visualization of connected devices per household vs reported IoT attacks.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Summary</h2>
+      <p id="statusText" class="muted">Loading data and chart...</p>
+      <div class="stats-row">
+        <div class="stat">
+          <div class="stat-value" id="avgDevices">—</div>
+          <div class="stat-label">Avg devices</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value" id="avgAttacks">—</div>
+          <div class="stat-label">Avg attacks/day</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value" id="corrVal">—</div>
+          <div class="stat-label">Correlation (r)</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Devices vs Attacks</h2>
+      <p class="muted">The number of IoT Devices connected in a household has been slowly increasing over time, but cyberattacks has been increasing at a dramatic rate. 
+        This graph shows how as more devices are being connected, risk also increases of being attacked. 
+      </p>
+      <div class="chart-container">
+        <canvas id="iotChart" width="900" height="420"></canvas>
+      </div>
+      <div id="messageBox" class="message hidden"></div>
+    </section>
+
+    <section class="card">
+      <h3>Raw data</h3>
+      <pre id="rawData" class="muted small">...</pre>
+      <p class="muted"> Data sources:
+- Bitdefender IoT Security Landscape Report, NETGEAR Smart Home Security Research </p>
+    </section>
+
+    <section class="card">
+      <h3>Conclusion</h3>
+      <p class="muted">The growth of IoT devices in modern households provides convenience and automation,
+        but it also increases cybersecurity risks. As more devices become connected,
+        attackers gain more opportunities to exploit vulnerabilities. Improving device
+         security, updating firmware, and securing home networks are important steps 
+         to reduce these risks.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
